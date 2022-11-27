@@ -1,5 +1,5 @@
 Welcome to the Credit-Card-Approval-Prediction-Using-Logistic-Regression wiki!
-`
+```Python
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -64,5 +64,5 @@ yhat[0:5]
 
 from sklearn import metrics
 print("Train set Accuracy: ", metrics.accuracy_score(y_train, neigh.predict(X_train)))
-print("Test set Accuracy: ", metrics.accuracy_score(y_test, yhat))'
+print("Test set Accuracy: ", metrics.accuracy_score(y_test, yhat))```
 
