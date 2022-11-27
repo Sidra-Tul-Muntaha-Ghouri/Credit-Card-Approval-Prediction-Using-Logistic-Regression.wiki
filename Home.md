@@ -1,4 +1,4 @@
-Welcome to the Credit-Card-Approval-Prediction-Using-Logistic-Regression wiki!
+# *K Nearest Neighbours*
 ```Python
 import pandas as pd
 import numpy as np
