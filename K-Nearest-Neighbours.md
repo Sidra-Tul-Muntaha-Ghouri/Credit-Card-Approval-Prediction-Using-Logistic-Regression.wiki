@@ -1,6 +1,11 @@
 # *K Nearest Neighbours*
 
-```Python
+**K-Nearest Neighbors** is a supervised learning algorithm. Where the data is 'trained' with data points corresponding to their classification. To predict the class of a given data point, it takes into account the classes of the 'K' nearest data points and chooses the class in which the majority of the 'K' nearest data points belong to as the predicted class.
+
+![](https://www.jcchouinard.com/wp-content/uploads/2021/08/image-8.png.webp)
+***
+
+``` Python
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -14,8 +19,8 @@ from pyodide.http import pyfetch
 async def download(url, filename):
     response = await pyfetch(url)
     if response.status == 200:
-        with open(filename, "wb") as f:
-            f.write(await response.bytes())
+        with open(filename, "wb") as f:``
+            f.write(await response.bytes())`
 
 path="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-ML0101EN-SkillsNetwork/labs/Module%203/data/teleCust1000t.csv"
 
