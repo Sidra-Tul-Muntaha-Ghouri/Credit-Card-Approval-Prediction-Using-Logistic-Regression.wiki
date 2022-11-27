@@ -1,4 +1,5 @@
 # *K Nearest Neighbours*
+
 ```Python
 import pandas as pd
 import numpy as np
@@ -62,7 +63,12 @@ yhat[0:5]
 
 ## Accuracy Evaluation
 
+'''In multilabel classification, accuracy classification score is a function that computes subset accuracy. 
+This function is equal to the jaccard_score function. Essentially, it calculates how closely the actual 
+labels and predicted labels are matched in the test set.'''
+
+
 from sklearn import metrics
 print("Train set Accuracy: ", metrics.accuracy_score(y_train, neigh.predict(X_train)))
-print("Test set Accuracy: ", metrics.accuracy_score(y_test, yhat))
+print("Test set Accuracy: ", metrics.accuracy_score(y_test, yhat))```
 
